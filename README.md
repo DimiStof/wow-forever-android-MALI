@@ -1,5 +1,6 @@
 # WoW Forever for Android
 
+https://1drv.ms/u/c/5e4eef38316a0774/IQD3jARSGgusTLlinryUUspSAcpDj0-ri13qj1Nuufwq8LA
 Play **World of Warcraft: Forever** on Snapdragon Android handhelds as a normal Android app. You tap the icon, press Play, and the game runs.
 
 This uses Blizzard's own **Windows ARM64** WoW client, so the game itself runs natively on the phone's CPU. Wine translates the Windows calls, and DXVK plus a patched Turnip Vulkan driver render the game on the Adreno GPU. Nothing is emulated as x86.
